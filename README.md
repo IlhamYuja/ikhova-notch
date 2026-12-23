@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="96" alt="Logo Ikhova Notch" />
+  <img src="assets/logo.png" width="96" alt="Logo Ikhova Notch" />
 </p>
 
 <h1 align="center">Ikhova Notch</h1>
@@ -10,21 +10,25 @@
   Ringan: dibangun dengan Rust (Tauri v2) + Svelte, RAM saat diam sekitar 35–60 MB.
 </p>
 
+<p align="center">
+  <a href="https://github.com/IlhamYuja/ikhova-notch/releases/latest/download/Ikhova-Notch-Setup.exe"><b>⬇ Unduh Ikhova-Notch-Setup.exe</b></a>
+</p>
+
 ---
 
 ## Instalasi
 
 ### 1. Unduh
 
-Buka halaman **[Releases](../../releases)** repo ini, lalu unduh file
-`Ikhova Notch_x.y.z_x64-setup.exe` dari rilis terbaru.
+Klik **[Ikhova-Notch-Setup.exe](https://github.com/IlhamYuja/ikhova-notch/releases/latest/download/Ikhova-Notch-Setup.exe)**. Unduhan langsung dimulai dan selalu mengambil
+versi terbaru. Catatan perubahan tiap versi ada di **[Releases](https://github.com/IlhamYuja/ikhova-notch/releases)**.
 
 Syarat: **Windows 10 (versi 1903 ke atas) atau Windows 11, 64-bit**. WebView2 sudah bawaan
 Windows 11; di Windows 10 installer akan memasangnya otomatis bila belum ada.
 
 ### 2. Pasang
 
-1. Klik dua kali file `...-setup.exe`.
+1. Klik dua kali file `Ikhova-Notch-Setup.exe`.
 2. Bila muncul layar biru **"Windows protected your PC"** (SmartScreen), klik
    **More info → Run anyway**. Ini muncul karena installer belum ditandatangani sertifikat
    berbayar, bukan karena berbahaya.
@@ -159,6 +163,11 @@ assets/           logo
 scripts/          alat bantu (ukur RAM)
 ```
 
+## Masukan & kontribusi
+
+- Menemukan bug atau punya ide fitur? Buka **[Issues](https://github.com/IlhamYuja/ikhova-notch/issues)**, sebaiknya dengan screenshot.
+- Ingin ikut memperbaiki? Fork repo ini, buat branch, jalankan cek di atas, lalu kirim Pull Request.
+
 ## Lisensi
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 IKHOVA
