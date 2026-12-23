@@ -1,0 +1,12 @@
+node_modules/
+ui/dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Konfigurasi alat lokal
+.claude/

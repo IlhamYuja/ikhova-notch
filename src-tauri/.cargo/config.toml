@@ -1,0 +1,8 @@
+# Tanam Visual C++ runtime ke dalam .exe, supaya pengguna tidak perlu
+# memasang "Visual C++ Redistributable" secara terpisah.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+

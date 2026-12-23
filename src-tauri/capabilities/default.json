@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Izin minimum untuk jendela island.",
+  "windows": [
+    "island",
+    "picker",
+    "pdf"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-focus"
+  ]
+}

@@ -1,0 +1,23 @@
+/* Jendela island transparan: hanya kapsul yang terlihat. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  color: var(--fg, #ffffff);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #60cdff;
+  outline-offset: 2px;
+}

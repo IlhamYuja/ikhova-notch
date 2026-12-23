@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Ikhova Notch: kapsul notch menggantung dari tepi atas. Warna polos, tanpa gradasi. -->
+  <rect width="1024" height="1024" rx="232" fill="#a8c7fa"/>
+  <path d="M196 0 H828 V296 A150 150 0 0 1 678 446 H346 A150 150 0 0 1 196 296 Z" fill="#0b0d11"/>
+  <circle cx="352" cy="250" r="60" fill="#a8c7fa"/>
+  <rect x="456" y="224" width="236" height="52" rx="26" fill="#ffffff" opacity="0.42"/>
+</svg>

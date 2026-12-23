@@ -1,0 +1,39 @@
+[package]
+name = "ikhova-notch"
+version = "0.0.1"
+description = "Dynamic Island untuk Windows"
+edition = "2021"
+license = "MIT"
+rust-version = "1.85"
+
+[lib]
+name = "ikhova_notch_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset", "tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.23.1"
+windows-core = "0.101"
+ureq = { version = "3.6.0", default-features = false, features = ["native-tls-no-default", "gzip"] }
+windows = { version = "0.101", features = ["Foundation", "Media_Control", "Storage_Streams", "System_Power", "Devices_Geolocation", "Win32_Foundation", "Win32_Media_Audio", "Win32_Media_Audio_Endpoints", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant", "Win32_System_Ole", "Win32_System_Rpc", "Win32_System_Threading", "Win32_System_Wmi", "Win32_UI_Shell_PropertiesSystem", "Win32_Devices_FunctionDiscovery", "Win32_Devices_Display", "Win32_Graphics_Gdi", "Win32_UI_Shell", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_UI_WindowsAndMessaging", "Win32_System_Time", "UI_Notifications", "UI_Notifications_Management", "ApplicationModel", "Networking_Connectivity", "Devices_Bluetooth", "Devices_Enumeration", "Win32_System_Registry", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_System_SystemInformation", "Win32_Networking_WinSock", "Win32_UI_Shell_Common", "Win32_Storage_EnhancedStorage", "Win32_System_Diagnostics_ToolHelp", "Devices_Radios", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Shutdown", "Win32_System_ProcessStatus", "Networking_NetworkOperators", "Win32_System_Power"] }
+webview2-com = "0.39"
+windows-core-wv2 = { version = "0.62", package = "windows-core" }
+windows-capture = "2.0.1"
+drag = "2.2"
+png = "0.18"
+tauri-plugin-global-shortcut = "2"
+windows-collections = "0.101"
+tauri-plugin-notification = "2"
+
+[profile.release]
+# Ukuran kecil + memori rendah: optimasi penuh, tanpa simbol debug.
+opt-level = 3
+lto = "thin"
+codegen-units = 8
+panic = "abort"
+strip = true
