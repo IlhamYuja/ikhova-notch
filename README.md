@@ -11,6 +11,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/IlhamYuja/ikhova-notch/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/IlhamYuja/ikhova-notch?label=release&color=0a7bbb" /></a>
+  <a href="LICENSE"><img alt="lisensi MIT" src="https://img.shields.io/badge/lisensi-MIT-0a7bbb" /></a>
+  <img alt="Windows 11 | 10" src="https://img.shields.io/badge/Windows-11%20%7C%2010-0a7bbb" />
+  <img alt="PC x64" src="https://img.shields.io/badge/PC-x64-0a7bbb" />
+  <img alt="Rust + Tauri" src="https://img.shields.io/badge/dibuat%20dengan-Rust%20%2B%20Tauri-0a7bbb" />
+</p>
+
+<p align="center">
   <a href="https://github.com/IlhamYuja/ikhova-notch/releases/latest/download/Ikhova-Notch-Setup.exe"><b>⬇ Unduh Ikhova-Notch-Setup.exe</b></a>
 </p>
 
